@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Задоволення від кожного шматочка</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <input type="radio" name="smart-filter" id="filter-all" checked>
+  <input type="radio" name="smart-filter" id="filter-cake">
+  <input type="radio" name="smart-filter" id="filter-pie">
+  <input type="radio" name="smart-filter" id="filter-roll">
+  <input type="radio" name="smart-filter" id="filter-muffin">
+  <input type="radio" name="smart-filter" id="filter-cheesecake">
+
+  <input type="radio" name="smart-filter" id="cal-upto-300">
+  <input type="radio" name="smart-filter" id="cal-upto-500">
+
+  <div class="main-wrapper">
+    
+    <header class="site-header">
+      <h1>Тортики & Тістечка</h1>
+    </header>
+
+    <div class="content-container">
+      
+      <aside class="sidebar">
+        
+        <div class="calorie-filter">
+          <h3>Калорії у порції</h3>
+          <div class="range-picker">
+            <label for="filter-all" class="range-label">Всі</label>
+            <label for="cal-upto-500" class="range-label">&lt; 500</label>
+            <label for="cal-upto-300" class="range-label">&lt; 300</label>
+          </div>
+          <p class="cal-hint">Оберіть межу калорійності</p>
+        </div>
+
+        <div class="filter-box">
+          <h3>Категорії</h3>
+          <div class="filter-buttons">
+            <label for="filter-all">Всі вироби</label>
+            <label for="filter-cake">Торт</label>
+            <label for="filter-pie">Пиріг</label>
+            <label for="filter-roll">Рулет</label>
+            <label for="filter-muffin">Тістечко</label>
+            <label for="filter-cheesecake">Сирник</label>
+          </div>
+          <div class="reset-btn-container">
+             <label for="filter-all" class="reset-link">Скинути фільтр</label>
+          </div>
+        </div>
+      </aside>
+
+      <main class="gallery">
+        
+        <div class="card type-cake cal-mid">
+          <div class="card-img">
+            <img src="photo/photo1.jpeg" alt="Малиновий трюфель">
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h2>Торт: Малиновий трюфель</h2>
+              <span class="calories">450 кКал</span>
+            </div>
+            <p class="desc">Шоколадний бісквіт, крем-чіз та малина.</p>
+          </div>
+        </div>
+
+        <div class="card type-muffin cal-mid">
+          <div class="card-img">
+            <img src="photo/photo2.jpeg" alt="Райдужна ейфорія">
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h2>Тістечко: Райдуга</h2>
+              <span class="calories">305 кКал</span>
+            </div>
+            <p class="desc">Яскраві коржі та ніжний крем.</p>
+          </div>
+        </div>
+
+        <div class="card type-pie cal-low">
+          <div class="card-img">
+            <img src="photo/photo3.jpeg" alt="Чорний ліс">
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h2>Пиріг: Чорний ліс</h2>
+              <span class="calories">298 кКал</span>
+            </div>
+            <p class="desc">Вишня, шоколад та вершки.</p>
+          </div>
+        </div>
+
+        <div class="card type-roll cal-mid">
+          <div class="card-img">
+            <img src="photo/photo4.jpeg" alt="Мандарин">
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h2>Рулет: Мандарин</h2>
+              <span class="calories">380 кКал</span>
+            </div>
+            <p class="desc">Цитрусовий бісквіт та легкий мус.</p>
+          </div>
+        </div>
+
+         <div class="card type-cheesecake cal-low">
+          <div class="card-img">
+            <img src="photo/photo5.jpeg" alt="Літній цитрус">
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h2>Сирник: Три ягоди</h2>
+              <span class="calories">265 кКал</span>
+            </div>
+            <p class="desc">Ніжна сирна основа та желе.</p>
+          </div>
+        </div>
+        
+         <div class="card type-cake cal-high">
+          <div class="card-img">
+            <img src="photo/photo6.jpeg" alt="Рожева малина">
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h2>Торт: Рожева мрія</h2>
+              <span class="calories">523 кКал</span>
+            </div>
+            <p class="desc">Бісквіт, малиновий мус, ягоди.</p>
+          </div>
+        </div>
+
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="contact-info">Контакти: tortik@smakota.ua</div>
+      <div class="copyright">© 2019 Smakota</div>
+    </footer>
+  </div>
+</body>
+</html>
